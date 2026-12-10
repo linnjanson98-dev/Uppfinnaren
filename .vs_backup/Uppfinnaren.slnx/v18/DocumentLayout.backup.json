@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\linnjanson98-dev\\Uppfinnaren\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{36668FBE-58C8-12FA-4CB1-F821F4D2BA4E}|Uppfinnaren.csproj|c:\\users\\user\\source\\repos\\linnjanson98-dev\\uppfinnaren\\uppfinnaren.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{36668FBE-58C8-12FA-4CB1-F821F4D2BA4E}|Uppfinnaren.csproj|solutionrelative:uppfinnaren.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36668FBE-58C8-12FA-4CB1-F821F4D2BA4E}|Uppfinnaren.csproj|c:\\users\\user\\source\\repos\\linnjanson98-dev\\uppfinnaren\\models\\creation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36668FBE-58C8-12FA-4CB1-F821F4D2BA4E}|Uppfinnaren.csproj|solutionrelative:models\\creation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36668FBE-58C8-12FA-4CB1-F821F4D2BA4E}|Uppfinnaren.csproj|c:\\users\\user\\source\\repos\\linnjanson98-dev\\uppfinnaren\\models\\mockcreationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36668FBE-58C8-12FA-4CB1-F821F4D2BA4E}|Uppfinnaren.csproj|solutionrelative:models\\mockcreationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36668FBE-58C8-12FA-4CB1-F821F4D2BA4E}|Uppfinnaren.csproj|c:\\users\\user\\source\\repos\\linnjanson98-dev\\uppfinnaren\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36668FBE-58C8-12FA-4CB1-F821F4D2BA4E}|Uppfinnaren.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36668FBE-58C8-12FA-4CB1-F821F4D2BA4E}|Uppfinnaren.csproj|c:\\users\\user\\source\\repos\\linnjanson98-dev\\uppfinnaren\\controllers\\creationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36668FBE-58C8-12FA-4CB1-F821F4D2BA4E}|Uppfinnaren.csproj|solutionrelative:controllers\\creationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36668FBE-58C8-12FA-4CB1-F821F4D2BA4E}|Uppfinnaren.csproj|c:\\users\\user\\source\\repos\\linnjanson98-dev\\uppfinnaren\\views\\creation\\index.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{36668FBE-58C8-12FA-4CB1-F821F4D2BA4E}|Uppfinnaren.csproj|solutionrelative:views\\creation\\index.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36668FBE-58C8-12FA-4CB1-F821F4D2BA4E}|Uppfinnaren.csproj|c:\\users\\user\\source\\repos\\linnjanson98-dev\\uppfinnaren\\models\\icreationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36668FBE-58C8-12FA-4CB1-F821F4D2BA4E}|Uppfinnaren.csproj|solutionrelative:models\\icreationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Uppfinnaren",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\linnjanson98-dev\\Uppfinnaren\\Uppfinnaren.csproj",
+              "RelativeDocumentMoniker": "Uppfinnaren.csproj",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\linnjanson98-dev\\Uppfinnaren\\Uppfinnaren.csproj",
+              "RelativeToolTip": "Uppfinnaren.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-10T14:01:28.615Z",
+              "EditorCaption": "",
+              "OwnerCaption": "Uppfinnaren"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CreationController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\linnjanson98-dev\\Uppfinnaren\\Controllers\\CreationController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CreationController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\linnjanson98-dev\\Uppfinnaren\\Controllers\\CreationController.cs",
+              "RelativeToolTip": "Controllers\\CreationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T12:33:38.439Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MockCreationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\linnjanson98-dev\\Uppfinnaren\\Models\\MockCreationRepository.cs",
+              "RelativeDocumentMoniker": "Models\\MockCreationRepository.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\linnjanson98-dev\\Uppfinnaren\\Models\\MockCreationRepository.cs",
+              "RelativeToolTip": "Models\\MockCreationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T13:07:24.221Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\linnjanson98-dev\\Uppfinnaren\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\linnjanson98-dev\\Uppfinnaren\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T13:24:43.923Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Creation.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\linnjanson98-dev\\Uppfinnaren\\Models\\Creation.cs",
+              "RelativeDocumentMoniker": "Models\\Creation.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\linnjanson98-dev\\Uppfinnaren\\Models\\Creation.cs",
+              "RelativeToolTip": "Models\\Creation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T12:51:36.805Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\linnjanson98-dev\\Uppfinnaren\\Views\\Creation\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Creation\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\linnjanson98-dev\\Uppfinnaren\\Views\\Creation\\Index.cshtml",
+              "RelativeToolTip": "Views\\Creation\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-10T12:44:22.586Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ICreationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\linnjanson98-dev\\Uppfinnaren\\Models\\ICreationRepository.cs",
+              "RelativeDocumentMoniker": "Models\\ICreationRepository.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\linnjanson98-dev\\Uppfinnaren\\Models\\ICreationRepository.cs",
+              "RelativeToolTip": "Models\\ICreationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T13:02:41.343Z",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

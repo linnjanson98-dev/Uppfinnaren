@@ -1,38 +1,90 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
 html {
   font-size: 14px;
 }
 
-@media (min-width: 768px) {
-  html {
-    font-size: 16px;
-  }
-}
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 2px solid #6eccc5;
+    outline-offset: 3px;
+} /* Jag har tagit bort bootstrap men ville ha kvar att det blir en fin ram när man tab:ar igenom sidan */
 
-.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
-  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
-}
-
-.navbar-light .navbar-brand:focus-visible, .navbar-light .navbar-nav .nav-link:focus-visible {
-  outline: 2px solid #212529;
-  outline-offset: 2px;
-  border-radius: 2px;
-  box-shadow: none;
-}
-
-html {
+/*html {
   position: relative;
-  min-height: 100%;
-}
+}   vet inte om denna behövs!*/
 
 body {
-  margin-bottom: 60px;
+    background-color: paleturquoise;
+    color: #6eccc5;
+    font-family: 'Book Antiqua';
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+    margin: 0 10px;
+}
+
+main{
+    flex: 1;
+}
+
+main, footer {
+    width: 100%;
+    background-color: darkslategray;
+    margin: 0 auto;
+    border: solid 2px black;
+}
+
+footer {
+    border-top: none;
+    text-align: center;
+}
+
+h1{
+   padding-left: 1rem; /* Igen vet inte om rem är bäst...*/
+}
+
+nav{
+    border-bottom: solid 2px black;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+}
+
+a {
+    color: lightcyan;
 }
 
 .form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
   color: var(--bs-secondary-color);
   text-align: end;
+ 
 }
 
 .form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
   text-align: start;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+
+    body{
+        margin: 0;
+    }
+
+    main, footer {
+        max-width: 1200px;
+        margin: 0 auto; 
+        /* Behöver nåt som gör att den aldrig är exakt lika bred som container */
+        padding: 1rem; /* Är rem rätt verkligen?? */
+    }
 }

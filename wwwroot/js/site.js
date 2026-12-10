@@ -2,3 +2,6 @@
 // for details on configuring this project to bundle and minify static web assets.
 
 // Write your JavaScript code.
+
+console.log("Hello from site.js!");
+console.log("This is a test message from site.js.");
