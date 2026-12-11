@@ -35,8 +35,6 @@ C:\Users\User\source\repos\linnjanson98-dev\Uppfinnaren\obj\Debug\net11.0\compre
 C:\Users\User\source\repos\linnjanson98-dev\Uppfinnaren\obj\Debug\net11.0\compressed\d6qxt95qe9-{0}-61n19gt1b8-61n19gt1b8.gz
 C:\Users\User\source\repos\linnjanson98-dev\Uppfinnaren\obj\Debug\net11.0\compressed\nk2457wcln-{0}-j1ysqm8v3j-j1ysqm8v3j.gz
 C:\Users\User\source\repos\linnjanson98-dev\Uppfinnaren\obj\Debug\net11.0\compressed\3no1jkvtz4-{0}-s4lgjzma9z-s4lgjzma9z.gz
-C:\Users\User\source\repos\linnjanson98-dev\Uppfinnaren\obj\Debug\net11.0\compressed\uewwyrsc6z-{0}-jzuf38xbvy-jzuf38xbvy.gz
-C:\Users\User\source\repos\linnjanson98-dev\Uppfinnaren\obj\Debug\net11.0\compressed\vj1lo0or7f-{0}-jzuf38xbvy-jzuf38xbvy.gz
 C:\Users\User\source\repos\linnjanson98-dev\Uppfinnaren\obj\Debug\net11.0\staticwebassets.build.json
 C:\Users\User\source\repos\linnjanson98-dev\Uppfinnaren\obj\Debug\net11.0\staticwebassets.build.json.cache
 C:\Users\User\source\repos\linnjanson98-dev\Uppfinnaren\obj\Debug\net11.0\staticwebassets.development.json
@@ -48,5 +46,7 @@ C:\Users\User\source\repos\linnjanson98-dev\Uppfinnaren\obj\Debug\net11.0\Uppfin
 C:\Users\User\source\repos\linnjanson98-dev\Uppfinnaren\obj\Debug\net11.0\Uppfinnaren.genruntimeconfig.cache
 C:\Users\User\source\repos\linnjanson98-dev\Uppfinnaren\obj\Debug\net11.0\ref\Uppfinnaren.dll
 C:\Users\User\source\repos\linnjanson98-dev\Uppfinnaren\obj\Debug\net11.0\Uppfinna.7D158958.Up2Date
-C:\Users\User\source\repos\linnjanson98-dev\Uppfinnaren\obj\Debug\net11.0\compressed\washf9jf51-{0}-st1y03y2du-st1y03y2du.gz
 C:\Users\User\source\repos\linnjanson98-dev\Uppfinnaren\obj\Debug\net11.0\compressed\vr22lp21r1-{0}-cdrf6c6y78-cdrf6c6y78.gz
+C:\Users\User\source\repos\linnjanson98-dev\Uppfinnaren\obj\Debug\net11.0\compressed\uewwyrsc6z-{0}-az5a4sm24u-az5a4sm24u.gz
+C:\Users\User\source\repos\linnjanson98-dev\Uppfinnaren\obj\Debug\net11.0\compressed\vj1lo0or7f-{0}-az5a4sm24u-az5a4sm24u.gz
+C:\Users\User\source\repos\linnjanson98-dev\Uppfinnaren\obj\Debug\net11.0\compressed\washf9jf51-{0}-x4gwr35mdk-x4gwr35mdk.gz
