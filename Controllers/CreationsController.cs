@@ -16,7 +16,6 @@ public class CreationsController : Controller
 
 	public IActionResult Index()
 	{
-		ViewBag.message = "Welcome to the Creations page!";
 		return View(_creationRepository.AllCreations);
 	}
 

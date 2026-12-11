@@ -9,7 +9,7 @@ html {
 a:focus-visible,
 button:focus-visible,
 input:focus-visible {
-    outline: 2px solid #6eccc5;
+    outline: 2px solid #9ab25d;
     outline-offset: 3px;
 } /* Jag har tagit bort bootstrap men ville ha kvar att det blir en fin ram när man tab:ar igenom sidan */
 
@@ -18,8 +18,8 @@ input:focus-visible {
 }   vet inte om denna behövs!*/
 
 body {
-    background-color: paleturquoise;
-    color: #6eccc5;
+    background-color: #adc178;
+    color: #3f3128;
     font-family: 'Book Antiqua';
     display: flex;
     flex-direction: column;
@@ -27,49 +27,140 @@ body {
     margin: 0 10px;
 }
 
-main{
+main {
     flex: 1;
+}
+
+h1 {
+    text-align: center;
+    margin: 1em auto 0;
+    text-decoration: dotted underline;
+    border: double 4px #52612e;
+    max-width: fit-content;
+    padding: 0.5em;
+    border-radius: 10px;
+}
+
+h2 {
+    margin: 1em 0.5em 1em 0.5em;
+    text-decoration: dotted underline;
+    padding-bottom: 1em;
+    border-bottom: dashed 1px #3f3128;
+}
+
+.homepageMessage {
+    padding-left: 2em;
+    display: flex;
+    flex-direction: column;
+}
+
+.cardLayout {
+    width: 100%;
+    height: auto;
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+/* Jag kommer ändra lite granna hur jag gjort här när det går att klicka på varje konstverk och öppna på en
+    ny sida. Kommer behövda dela upp det så bilderna är olika storlek på sidan med alla alster och sidan där man 
+    tittar på en specifik. 
+*/
+.creationCard {
+    display: grid;
+    grid-template-columns: minmax(80px, 30%) minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    gap: 1em;
+    padding: 0 1em 1em;
+    margin-bottom: 1em;
+    border-bottom: dashed 1px #3f3128;
+}
+
+.creationCard img {
+    grid-row: 1/4;
+    grid-column: 1;
+    width: 100%;
+    height: auto;
+}
+
+.creationCard h3 {
+    grid-row: 1;
+    grid-column: 2;
+}
+
+.creationCard h4 {
+    grid-row: 2;
+    grid-column: 2;
+}
+
+.creationCard h3, .creationCard h4 {
+    align-self: center;
+    justify-content: center;
+    margin: 0;
+    
 }
 
 main, footer {
     width: 100%;
-    background-color: darkslategray;
+    background-color: #dde5b6;
     margin: 0 auto;
-    border: solid 2px black;
+    border: solid 2px #6c584c;
 }
 
 footer {
+    display: flex;
+    justify-content: space-around;
     border-top: none;
     text-align: center;
+    padding: 0.5em;
 }
 
-h1{
-   padding-left: 1rem; /* Igen vet inte om rem är bäst...*/
+footer p{
+    margin: 0;
 }
 
-nav{
-    border-bottom: solid 2px black;
+
+
+nav {
+    border-bottom: solid 2px #6c584c;
 }
 
 nav ul {
     list-style-type: none;
     display: flex;
-    flex-direction: row;
-    gap: 1rem;
+    flex-direction: column;
+    text-align: center;
+    justify-content: space-around;
+    gap: 0.5em;
+    margin: 0;
+    padding: 1em;
+    font-size: larger;
 }
+
+    nav ul li {
+        display: inline-block;
+        padding: 0.5em;
+        flex: 1;
+        border: solid 2px #6c584c;
+        background-color: #a98467;
+    }
+
+        nav ul li a {
+            color: #3f3128;
+        }
 
 a {
-    color: lightcyan;
+    color: #3f3128;
+    display: inline-block;
+    align-self: center;
+    text-align: center;
 }
 
-.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
-  color: var(--bs-secondary-color);
-  text-align: end;
- 
-}
-
-.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
-  text-align: start;
+.contactInfo ul {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    list-style-type: symbols(fixed "☏" "＠" "◎");
+    padding-left: 2em;
 }
 
 @media (min-width: 768px) {
@@ -77,14 +168,60 @@ a {
         font-size: 16px;
     }
 
-    body{
-        margin: 0;
+    h1{
+        text-align: left;
+        margin: 1em;
+        font-size: 45px;
+    }
+
+    h2 {
+        margin: 2em 0 1em;
+        padding-left: 1em;
+        font-size: 35px;
+    }
+
+    h3 {
+        font-size: 25px;
+    }
+
+    h4 {
+        font-size: 20px;
+    }
+
+    .cardLayout {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1em;
+    }
+
+    .creationCard {
+        padding: 0 0 0 1em;
+        min-width: 0;
+        padding-bottom: 1em;
+        margin-bottom: 0;
+        border-left: dashed 1px #3f3128;
+    }
+
+    main{
+        padding: 1em;
     }
 
     main, footer {
+        width: 100%;
         max-width: 1200px;
-        margin: 0 auto; 
+        margin: 0 auto;
         /* Behöver nåt som gör att den aldrig är exakt lika bred som container */
-        padding: 1rem; /* Är rem rätt verkligen?? */
     }
+
+    nav ul {
+        justify-content: flex-start;
+        flex-direction: row;
+        padding-top: 0;
+    }
+
+    .contactInfo ul{
+        padding-left: 3.5em;
+    }
+    
+
+   
 }

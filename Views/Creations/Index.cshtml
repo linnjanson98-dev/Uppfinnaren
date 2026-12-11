@@ -2,18 +2,21 @@
 	ViewData["Title"] = "Creations";
 }
 
-<h1>Creations</h1>
+<h2>Samlade verk</h2>
 
 @model IEnumerable<Creation>
 
-<p>@ViewBag.message</p>
+<div class="cardLayout">
+	@foreach (var creation in Model)
+	{
+		<div class="creationCard">
 
-@foreach (var creation in Model)
-{
-	<div>
-		<h2>@creation.Title</h2>
-		<h3>@creation.Material</h3>
-		<p>@creation.Description</p>
-	</div>
+			<img src="~/img/@(creation.Title)_@(creation.CreationID).jpg" alt="Bild av @creation.Title">
+			<h3>@creation.Title</h3>
+			<h4>Gjord i: @creation.Material</h4>
 
-}
+		</div>
+
+	}
+</div>
+
