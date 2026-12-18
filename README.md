@@ -4,9 +4,11 @@ Detta är en hemsida för en påhittad kund som ville ha en sida där han kunde 
 
 Projektet är utvecklat med ASP.Net Core MVC. 
 
-# Mockdata
+Bilderna kommer från https://www.pexels.com/ 
 
-  Alla konstverk och alster skapas i en MockRepository och är bara mockdata och kan enkelt bytas ut till riktig data i framtiden. 
+# Data
+
+  Använder InMemoryDatabase för att skapa data. 
 
 # För att kunna köra projektet behöver du 
 - .NET SDK (version net11.0)
