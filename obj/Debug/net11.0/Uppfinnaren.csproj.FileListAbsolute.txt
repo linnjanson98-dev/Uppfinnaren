@@ -49,4 +49,8 @@ C:\Users\User\source\repos\linnjanson98-dev\Uppfinnaren\obj\Debug\net11.0\Uppfin
 C:\Users\User\source\repos\linnjanson98-dev\Uppfinnaren\obj\Debug\net11.0\compressed\vr22lp21r1-{0}-cdrf6c6y78-cdrf6c6y78.gz
 C:\Users\User\source\repos\linnjanson98-dev\Uppfinnaren\obj\Debug\net11.0\compressed\uewwyrsc6z-{0}-az5a4sm24u-az5a4sm24u.gz
 C:\Users\User\source\repos\linnjanson98-dev\Uppfinnaren\obj\Debug\net11.0\compressed\vj1lo0or7f-{0}-az5a4sm24u-az5a4sm24u.gz
-C:\Users\User\source\repos\linnjanson98-dev\Uppfinnaren\obj\Debug\net11.0\compressed\washf9jf51-{0}-x4gwr35mdk-x4gwr35mdk.gz
+C:\Users\User\source\repos\linnjanson98-dev\Uppfinnaren\bin\Debug\net11.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\User\source\repos\linnjanson98-dev\Uppfinnaren\bin\Debug\net11.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\User\source\repos\linnjanson98-dev\Uppfinnaren\bin\Debug\net11.0\Microsoft.EntityFrameworkCore.InMemory.dll
+C:\Users\User\source\repos\linnjanson98-dev\Uppfinnaren\obj\Debug\net11.0\Uppfinnaren.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\linnjanson98-dev\Uppfinnaren\obj\Debug\net11.0\compressed\washf9jf51-{0}-lx059qjvjh-lx059qjvjh.gz

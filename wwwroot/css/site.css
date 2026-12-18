@@ -13,10 +13,6 @@ input:focus-visible {
     outline-offset: 3px;
 } /* Jag har tagit bort bootstrap men ville ha kvar att det blir en fin ram när man tab:ar igenom sidan */
 
-/*html {
-  position: relative;
-}   vet inte om denna behövs!*/
-
 body {
     background-color: #adc178;
     color: #3f3128;
@@ -54,6 +50,26 @@ h2 {
     flex-direction: column;
 }
 
+.categories{
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+    font-size: 15px;
+}
+
+.categories li a{
+    display: flex;
+    flex-direction: row;
+    gap: 1em;
+}
+
+.categories li a img{
+    width: 20%;
+    height: auto;
+    min-width: 0;
+}
+
 .cardLayout {
     width: 100%;
     height: auto;
@@ -68,7 +84,7 @@ h2 {
 .creationCard {
     display: grid;
     grid-template-columns: minmax(80px, 30%) minmax(0, 1fr);
-    grid-template-rows: auto auto;
+    grid-template-rows: auto auto 1fr;
     gap: 1em;
     padding: 0 1em 1em;
     margin-bottom: 1em;
@@ -136,17 +152,18 @@ nav ul {
     font-size: larger;
 }
 
-    nav ul li {
-        display: inline-block;
-        padding: 0.5em;
-        flex: 1;
-        border: solid 2px #6c584c;
-        background-color: #a98467;
-    }
+nav ul li {
+    display: inline-block;
+    flex: 1;
+}
 
-        nav ul li a {
-            color: #3f3128;
-        }
+nav ul li a {
+    color: #3f3128;
+    width: 100%; /* Fixade så hela boxen är klickbar, förut var det bara texten.*/
+    padding: 0.5em;
+    border: solid 2px #6c584c;
+    background-color: #a98467;
+}
 
 a {
     color: #3f3128;
@@ -188,6 +205,21 @@ a {
         font-size: 20px;
     }
 
+    .categories {
+        font-size: 30px;
+        width: 50%;
+    }
+
+    .categories li {
+        border-bottom: solid 2px #52612e;
+        padding-bottom: 1em;
+    }
+
+        .categories li a {
+            text-decoration: none;
+            color: #562f15;
+        }
+
     .cardLayout {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 1em;
@@ -199,6 +231,12 @@ a {
         padding-bottom: 1em;
         margin-bottom: 0;
         border-left: dashed 1px #3f3128;
+    }
+
+    .creationCard img{
+        max-height: 80%;
+        max-width: 100%;
+        width: auto;
     }
 
     main{
@@ -222,6 +260,4 @@ a {
         padding-left: 3.5em;
     }
     
-
-   
 }
