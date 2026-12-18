@@ -1,22 +1,17 @@
 @{
-	ViewData["Title"] = "Creations";
+	ViewData["Title"] = "CreationCategories";
+	@model IEnumerable<CreationCategory>
 }
 
-<h2>Samlade verk</h2>
-
-@model IEnumerable<Creation>
-
-<div class="cardLayout">
-	@foreach (var creation in Model)
+<h2>Kategorier</h2>
+<!-- Nu skrivs det bara ut kategorier här som länkar till sidor där man kan se alla verken.-->
+<ul class="categories">
+	@foreach (CreationCategory category in Model)
 	{
-		<div class="creationCard">
-
-			<img src="~/img/@(creation.Title)_@(creation.CreationID).jpg" alt="Bild av @creation.Title">
-			<h3>@creation.Title</h3>
-			<h4>Gjord i: @creation.Material</h4>
-
-		</div>
-
+		<li><a href="/creations/category/@category.CreationCategoryID"><img src="@category.CategoryImage" alt="Bild för kategoring @category.Name">@category.Name</a></li>
 	}
-</div>
+</ul>
+
+
+
 

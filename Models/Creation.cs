@@ -5,17 +5,14 @@ namespace Uppfinnaren.Models;
 public class Creation
 {
 	
-	//Vad behöver man för delar av ett alster?
-	//Info?
-	//Bild?
-	//Titel?
-	//ID? 
+	//Nu får varje objekt en bild när de skapas och ett CategoryID för att sorteras rätt. 
 
 	public string Title { get; set; } = string.Empty;
 	public string Material { get; set; } = string.Empty;
     public string Description { get; set; } = string.Empty;
-	//public string ImageUrl { get; set; } = string.Empty; 
-	//URL till bild? Kanske räcker med att bara lägga in en bild i wwwroot-mappen och sedan länka så länge?
-    public int CreationID { get; set; } //Unikt ID för varje alster? 
+	public string ImageUrl { get; set; } = string.Empty; 
+	
+    public int CreationID { get; set; } //Detta är inte mest nödvändigt nu, men om jag skulle byggt ut med mer detaljerade sidor för varje alster är denna bra 
+	public int CreationCategoryID { get; set; }
 
 }

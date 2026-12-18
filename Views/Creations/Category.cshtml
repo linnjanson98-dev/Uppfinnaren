@@ -1,0 +1,27 @@
+﻿<!-- Ny view här för att visa de olika verken som finns i de olika kategorierna. 
+	Hade en tanke förra veckan om att man skulle kunna klicka på de olika verken och få upp en mer detaljerad sida men 
+	valde att inte göra det denna veckan pga. tiden. 
+-->
+
+@{
+	ViewData["Title"] = "Creations";
+	CreationCategory creationCategory = ViewBag.Category;
+	@model IEnumerable<Creation>
+}
+
+<h2>@creationCategory.Name</h2>
+
+<div class="cardLayout">
+	@foreach (var creation in Model)
+	{
+		<div class="creationCard">
+
+			<img src="@creation.ImageUrl" alt="Bild av @creation.Title">
+			<h3>@creation.Title</h3>
+			<h4>Gjord i: @creation.Material</h4>
+			<p>@creation.Description</p>
+
+		</div>
+
+	}
+</div>
