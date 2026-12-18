@@ -15,7 +15,7 @@ public class CreationsController : Controller
 
 	public IActionResult Index()
 	{
-		return View(_creationRepository.AllCreationCategories); //Här kanske det behövs nåt annat? Typ min CreationsList 
+		return View(_creationRepository.AllCreationCategories); 
 	}
 
 	public IActionResult Category(int id)
